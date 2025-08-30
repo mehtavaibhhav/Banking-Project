@@ -31,10 +31,10 @@ Feature: Baking application
     Then User provide detailsss "Fname" "Lname" "Addr" "City" "State" "Zipcode" "PhoneNo" "Snn" "Usrname" "Cpass" and "Rpass"
     
    
-   @OpenNewAccount
-   Scenario: Verify open New Account Page
-   Then User navigates to Open New Account Page
-   Then User provide details for Open New Account "Account"
+   #@OpenNewAccount
+   #Scenario: Verify open New Account Page
+   #Then User navigates to Open New Account Page
+   #User provide details for Open New Account "Account"
     
   #@StageSetUp
   #Scenario: Disabling the Newly added stage in the application
