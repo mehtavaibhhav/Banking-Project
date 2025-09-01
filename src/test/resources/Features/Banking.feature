@@ -9,6 +9,7 @@ Feature: Baking application
   Scenario: Update contact information
     Then User navigates to update contact information page
     Then User provides details "FirstName" "LastName" "Address" and "City"
+    
 
  @RequestLoan
   Scenario Outline: Apply for loan
